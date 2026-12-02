@@ -190,6 +190,7 @@ public class Client {
             System.out.println("[ERROR] Deleting failed.");
         }
         System.out.println();
+        
         id++;
 
     }

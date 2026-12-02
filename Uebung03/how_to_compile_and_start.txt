@@ -1,0 +1,10 @@
+java -cp "..:/usr/share/java/*" RPCWithBuffer.RPC_Server 5000
+
+java -cp "..:/usr/share/java/*" RPCWithBuffer.RPC_Socket localhost 5000
+
+javac -cp "..:/usr/share/java/*" *.java
+
+
+java -cp ".:/usr/share/java/*" uebung03_01_server 5000
+
+java -cp ".:/usr/share/java/*" uebung03_01_socket localhost 5000

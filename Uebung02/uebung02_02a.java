@@ -42,6 +42,7 @@ public class uebung02_02a {
                         // Read HTTP Headers
                         String inputLine;
 
+                        
                         while ((inputLine = in.readLine()) != null
                                 && !inputLine.isEmpty()) {
                             // Read until empty line
